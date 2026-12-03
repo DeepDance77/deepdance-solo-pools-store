@@ -22,7 +22,7 @@ services:
         chmod 700 /data/secrets
 
   node:
-    image: ghcr.io/deepdance77/peercoin-solo-pool-node:v0.1.4
+    image: ghcr.io/deepdance77/peercoin-solo-pool-node:v0.2.0
     user: "1000:1000"
     init: true
     restart: on-failure
@@ -42,7 +42,7 @@ services:
       - "9901:9901"   # nur P2P; der RPC-Port 9902 wird nie veroeffentlicht
 
   web:
-    image: ghcr.io/deepdance77/peercoin-solo-pool:v0.1.4
+    image: ghcr.io/deepdance77/peercoin-solo-pool:v0.2.0
     user: "1000:1000"
     init: true
     restart: on-failure
@@ -62,5 +62,5 @@ services:
     ports:
       - "9876:9876"   # Stratum fuer die Miner
       # Dashboard direkt im Heimnetz. Noetig, weil 5tratumOS (gemessen, v0.8.56) keinen app_proxy-Container startet und die
-      # App-Kachel direkt <IP>:8780 oeffnet. Das Dashboard hat ein eigenes Passwort. Auf umbrelOS umgeht dieser Port den App-Proxy.
+      # App-Kachel direkt <IP>:8780 oeffnet. Das Dashboard hat kein Passwort (nur im Heimnetz). Auf umbrelOS umgeht dieser Port den App-Proxy.
       - "8780:8780"
