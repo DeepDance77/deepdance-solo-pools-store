@@ -2,7 +2,7 @@ manifestVersion: 1
 id: ppc-solo-ecash
 category: altcoin
 name: eCash Solo Pool
-version: "0.1.2"
+version: "0.1.3"
 tagline: eCash full node with your own solo mining pool
 description: >-
   eCash Solo Pool runs an eCash full node (Bitcoin ABC) and a Stratum V1 solo mining pool for SHA256d miners
