@@ -22,7 +22,7 @@ services:
         chmod 700 /data/secrets
 
   node:
-    image: ghcr.io/deepdance77/peercoin-solo-pool-node:v0.2.3
+    image: ghcr.io/deepdance77/peercoin-solo-pool-node:v0.2.4
     user: "1000:1000"
     init: true
     restart: on-failure
@@ -42,7 +42,7 @@ services:
       - "9901:9901"   # nur P2P; der RPC-Port 9902 wird nie veroeffentlicht
 
   web:
-    image: ghcr.io/deepdance77/peercoin-solo-pool:v0.2.3
+    image: ghcr.io/deepdance77/peercoin-solo-pool:v0.2.4
     user: "1000:1000"
     init: true
     restart: on-failure
