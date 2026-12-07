@@ -33,7 +33,7 @@ submitter: eCash Solo Pool contributors
 submission: https://github.com/DeepDance77/ecash-solo-pool
 dependencies: []
 port: 8781
-icon: https://raw.githubusercontent.com/DeepDance77/peercoin-solo-pool-store/main/ppc-solo-ecash/icon.svg?rev=2
+icon: https://raw.githubusercontent.com/DeepDance77/deepdance-solo-pools-store/main/ppc-solo-ecash/icon.svg?rev=2
 gallery: []
 path: ""
 defaultUsername: ""
