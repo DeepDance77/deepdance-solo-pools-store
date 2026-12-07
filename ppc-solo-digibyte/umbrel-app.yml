@@ -2,7 +2,7 @@ manifestVersion: 1
 id: ppc-solo-digibyte
 category: altcoin
 name: DigiByte Solo Pool
-version: "0.1.0"
+version: "0.1.1"
 tagline: DigiByte full node with your own solo mining pool
 description: >-
   DigiByte Solo Pool runs a DigiByte Core full node and a Stratum V1 solo mining pool for SHA256d miners

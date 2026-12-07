@@ -2,7 +2,7 @@ manifestVersion: 1
 id: ppc-solo-bitcoincash
 category: altcoin
 name: Bitcoin Cash Solo Pool
-version: "0.1.0"
+version: "0.1.1"
 tagline: Bitcoin Cash full node with your own solo mining pool
 description: >-
   Bitcoin Cash Solo Pool runs a Bitcoin Cash full node (Bitcoin Cash Node, BCHN) and a Stratum V1 solo mining pool for SHA256d miners
