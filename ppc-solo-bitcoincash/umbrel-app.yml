@@ -33,7 +33,7 @@ submitter: Bitcoin Cash Solo Pool contributors
 submission: https://github.com/DeepDance77/bitcoincash-solo-pool
 dependencies: []
 port: 8783
-icon: https://raw.githubusercontent.com/DeepDance77/peercoin-solo-pool-store/main/ppc-solo-bitcoincash/icon.svg?rev=2
+icon: https://raw.githubusercontent.com/DeepDance77/deepdance-solo-pools-store/main/ppc-solo-bitcoincash/icon.svg?rev=2
 gallery: []
 path: ""
 defaultUsername: ""
