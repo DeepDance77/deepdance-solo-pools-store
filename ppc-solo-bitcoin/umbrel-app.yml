@@ -2,7 +2,7 @@ manifestVersion: 1
 id: ppc-solo-bitcoin
 category: altcoin
 name: Bitcoin Solo Pool
-version: "0.1.1"
+version: "0.1.2"
 tagline: Bitcoin full node with your own solo mining pool
 description: >-
   Bitcoin Solo Pool runs a Bitcoin full node (Bitcoin Core) and a Stratum V1 solo mining pool for SHA256d miners

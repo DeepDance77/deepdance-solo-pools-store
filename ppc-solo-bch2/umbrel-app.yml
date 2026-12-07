@@ -2,7 +2,7 @@ manifestVersion: 1
 id: ppc-solo-bch2
 category: altcoin
 name: BCH2 Solo Pool
-version: "0.1.1"
+version: "0.1.2"
 tagline: Bitcoin Cash II full node with your own solo mining pool
 description: >-
   BCH2 Solo Pool runs a Bitcoin Cash II full node (Bitcoin Cash II Core, BCH2 Core) and a Stratum V1 solo mining pool for SHA256d miners
