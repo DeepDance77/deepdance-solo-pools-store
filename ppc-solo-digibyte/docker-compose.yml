@@ -22,7 +22,7 @@ services:
         chmod 700 /data/secrets
 
   node:
-    image: ghcr.io/deepdance77/digibyte-solo-pool-node:v0.1.1
+    image: ghcr.io/deepdance77/digibyte-solo-pool-node:v0.1.2
     user: "1000:1000"
     init: true
     restart: on-failure
@@ -42,7 +42,7 @@ services:
       - "12024:12024"   # nur P2P; der RPC-Port 14022 wird nie veroeffentlicht
 
   web:
-    image: ghcr.io/deepdance77/digibyte-solo-pool:v0.1.1
+    image: ghcr.io/deepdance77/digibyte-solo-pool:v0.1.2
     user: "1000:1000"
     init: true
     restart: on-failure

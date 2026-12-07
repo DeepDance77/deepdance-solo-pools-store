@@ -22,7 +22,7 @@ services:
         chmod 700 /data/secrets
 
   node:
-    image: ghcr.io/deepdance77/bitcoin-solo-pool-node:v0.1.1
+    image: ghcr.io/deepdance77/bitcoin-solo-pool-node:v0.1.2
     user: "1000:1000"
     init: true
     restart: on-failure
@@ -42,7 +42,7 @@ services:
       - "8335:8333"   # nur P2P (Host-Port 8335, weil 8333 und 8334 bei eCash und Bitcoin Cash belegt sind); der RPC-Port 8332 wird nie veroeffentlicht
 
   web:
-    image: ghcr.io/deepdance77/bitcoin-solo-pool:v0.1.1
+    image: ghcr.io/deepdance77/bitcoin-solo-pool:v0.1.2
     user: "1000:1000"
     init: true
     restart: on-failure
