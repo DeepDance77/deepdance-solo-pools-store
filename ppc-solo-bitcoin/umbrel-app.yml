@@ -33,7 +33,7 @@ submitter: Bitcoin Solo Pool contributors
 submission: https://github.com/DeepDance77/bitcoin-solo-pool
 dependencies: []
 port: 8785
-icon: https://raw.githubusercontent.com/DeepDance77/peercoin-solo-pool-store/main/ppc-solo-bitcoin/icon.svg
+icon: https://raw.githubusercontent.com/DeepDance77/peercoin-solo-pool-store/main/ppc-solo-bitcoin/icon.svg?rev=2
 gallery: []
 path: ""
 defaultUsername: ""

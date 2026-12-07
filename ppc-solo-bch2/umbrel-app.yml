@@ -33,7 +33,7 @@ submitter: BCH2 Solo Pool contributors
 submission: https://github.com/DeepDance77/bch2-solo-pool
 dependencies: []
 port: 8784
-icon: https://raw.githubusercontent.com/DeepDance77/peercoin-solo-pool-store/main/ppc-solo-bch2/icon.svg
+icon: https://raw.githubusercontent.com/DeepDance77/peercoin-solo-pool-store/main/ppc-solo-bch2/icon.svg?rev=2
 gallery: []
 path: ""
 defaultUsername: ""
