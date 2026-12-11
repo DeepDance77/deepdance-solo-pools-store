@@ -19,6 +19,12 @@ Kostenlose Solo-Mining-Pool-Nodes für den Raspberry Pi 5. 0 % Gebühr, die komp
 | Bitcoin Cash (BCH) | Bitcoin Cash Node 29.2.0 | 9879 | 8783 | [bitcoincash-solo-pool](https://github.com/DeepDance77/bitcoincash-solo-pool) |
 | Bitcoin Cash II (BCH2) | Bitcoin Cash II Core 27.0.4 | 9880 | 8784 | [bch2-solo-pool](https://github.com/DeepDance77/bch2-solo-pool) |
 
+### Tools
+
+| App | What it does | Dashboard | Repository |
+|---|---|---|---|
+| ControlMyMiner | Control Bitaxe and NerdQAxe miners: pool library with one-click main/fallback pool, NerdQAxe dual pool, saved setups, remote overclocking with safety limits | 8786 | [control-my-miner](https://github.com/DeepDance77/control-my-miner) |
+
 ## Install
 
 1. Raspberry Pi 5 (8 GB) with an SSD (NVMe recommended; at least 1 TB for Bitcoin) running umbrelOS or 5tratumOS.
