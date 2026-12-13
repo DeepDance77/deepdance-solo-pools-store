@@ -2,7 +2,7 @@ manifestVersion: 1
 id: ppc-solo-bitcoinsilver
 category: altcoin
 name: Bitcoin Silver Solo Pool
-version: "0.1.0"
+version: "0.1.1"
 tagline: Bitcoin Silver full node with your own solo mining pool
 description: >-
   Bitcoin Silver Solo Pool runs a Bitcoin Silver full node (Bitcoin Silver Core, built from source) and a Stratum V1 solo mining pool for SHA256d miners
@@ -33,7 +33,7 @@ support: https://github.com/DeepDance77/bitcoinsilver-solo-pool/issues
 submitter: Bitcoin Silver Solo Pool contributors
 submission: https://github.com/DeepDance77/bitcoinsilver-solo-pool
 dependencies: []
-port: 8786
+port: 8787
 icon: https://raw.githubusercontent.com/DeepDance77/deepdance-solo-pools-store/main/ppc-solo-bitcoinsilver/icon.svg?rev=2
 gallery: []
 path: ""
