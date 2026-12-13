@@ -16,7 +16,7 @@ services:
     command: ["/bin/sh", "-ec", "chown -R 1000:1000 /data"]
 
   web:
-    image: ghcr.io/deepdance77/control-my-miner:v0.2.0
+    image: ghcr.io/deepdance77/control-my-miner:v0.2.1
     user: "1000:1000"
     init: true
     restart: on-failure
