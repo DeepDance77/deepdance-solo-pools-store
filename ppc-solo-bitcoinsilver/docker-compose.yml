@@ -22,7 +22,7 @@ services:
         chmod 700 /data/secrets
 
   node:
-    image: ghcr.io/deepdance77/bitcoinsilver-solo-pool-node:v0.1.1
+    image: ghcr.io/deepdance77/bitcoinsilver-solo-pool-node:v0.1.2
     user: "1000:1000"
     init: true
     restart: on-failure
@@ -39,10 +39,10 @@ services:
       - ${APP_DATA_DIR}/data/node:/data
       - ${APP_DATA_DIR}/data/secrets:/secrets
     ports:
-      - "10566:10566"   # nur P2P (Host-Port 10566, weil 10566 und 8334 bei eCash und Bitcoin Cash belegt sind); der RPC-Port 10567 wird nie veroeffentlicht
+      - "10566:10566"   # nur P2P (Host-Port 10566, weil 10566 und 8334 bei eCash und Bitcoin Cash belegt sind); der RPC-Port 10568 wird nie veroeffentlicht
 
   web:
-    image: ghcr.io/deepdance77/bitcoinsilver-solo-pool:v0.1.1
+    image: ghcr.io/deepdance77/bitcoinsilver-solo-pool:v0.1.2
     user: "1000:1000"
     init: true
     restart: on-failure
