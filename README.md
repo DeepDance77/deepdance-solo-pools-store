@@ -18,6 +18,8 @@ Kostenlose Solo-Mining-Pool-Nodes für den Raspberry Pi 5. 0 % Gebühr, die komp
 | eCash (XEC) | Bitcoin ABC 0.34.6 | 9877 | 8781 | [ecash-solo-pool](https://github.com/DeepDance77/ecash-solo-pool) |
 | Bitcoin Cash (BCH) | Bitcoin Cash Node 29.2.0 | 9879 | 8783 | [bitcoincash-solo-pool](https://github.com/DeepDance77/bitcoincash-solo-pool) |
 | Bitcoin Cash II (BCH2) | Bitcoin Cash II Core 27.0.4 | 9880 | 8784 | [bch2-solo-pool](https://github.com/DeepDance77/bch2-solo-pool) |
+| Bitcoin Silver (BTCS) | Bitcoin Silver (built from source) | 9882 | 8787 | [bitcoinsilver-solo-pool](https://github.com/DeepDance77/bitcoinsilver-solo-pool) |
+| Fractal Bitcoin (FB) | Fractal Bitcoin 0.4.0 (built from source) | 9883 | 8788 | [fractalbitcoin-solo-pool](https://github.com/DeepDance77/fractalbitcoin-solo-pool) |
 
 ### Tools
 
