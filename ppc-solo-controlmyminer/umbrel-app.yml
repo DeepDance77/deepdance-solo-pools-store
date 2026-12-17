@@ -2,7 +2,7 @@ manifestVersion: 1
 id: ppc-solo-controlmyminer
 category: bitcoin
 name: ControlMyMiner
-version: "0.3.0"
+version: "0.3.1"
 tagline: Control your Bitaxe and NerdQAxe miners from one place
 description: >-
   ControlMyMiner brings all your AxeOS miners (Bitaxe, NerdQAxe) into one dashboard.
