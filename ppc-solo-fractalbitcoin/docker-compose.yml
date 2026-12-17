@@ -22,7 +22,7 @@ services:
         chmod 700 /data/secrets
 
   node:
-    image: ghcr.io/deepdance77/fractalbitcoin-solo-pool-node:v0.1.2
+    image: ghcr.io/deepdance77/fractalbitcoin-solo-pool-node:v0.1.3
     user: "1000:1000"
     init: true
     restart: on-failure
@@ -43,7 +43,7 @@ services:
       - "8336:8333"   # nur P2P (Host-Port 8336, weil 8333, 8334 und 8335 bei eCash, Bitcoin Cash und Bitcoin belegt sind); der RPC-Port 8332 wird nie veroeffentlicht
 
   web:
-    image: ghcr.io/deepdance77/fractalbitcoin-solo-pool:v0.1.2
+    image: ghcr.io/deepdance77/fractalbitcoin-solo-pool:v0.1.3
     user: "1000:1000"
     init: true
     restart: on-failure
