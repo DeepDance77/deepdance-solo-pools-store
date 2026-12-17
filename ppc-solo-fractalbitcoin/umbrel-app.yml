@@ -2,7 +2,7 @@ manifestVersion: 1
 id: ppc-solo-fractalbitcoin
 category: altcoin
 name: Fractal Bitcoin Solo Pool
-version: "0.1.0"
+version: "0.1.1"
 tagline: Fractal Bitcoin (FB) full node with your own solo mining pool
 description: >-
   Fractal Bitcoin Solo Pool runs a Fractal Bitcoin full node (a Bitcoin Core fork, MIT) and a Stratum V1 solo mining pool for SHA256d miners
