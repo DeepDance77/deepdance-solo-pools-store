@@ -1,0 +1,49 @@
+manifestVersion: 1
+id: ppc-solo-jellyfin
+category: media
+name: Jellyfin
+version: "12.4"
+tagline: Your own movies, series and music on every screen – free and open source
+description: >-
+  Jellyfin is a free, open-source media server. It organizes your movies, TV shows, music and photos with posters and
+  details, and streams them to the web browser, phones, tablets, smart TVs and streaming boxes. All features are free:
+  there is no subscription.
+
+
+  Getting started:
+    - Open Jellyfin and create your admin account in the setup wizard.
+    - Add a library and pick a folder below `/drives`. There you find every drive you have mounted in CoinNodeOS
+      (Storage tab). Jellyfin only reads these drives and never changes your files.
+    - Install the Jellyfin app on your TV or phone and add the server by address: `http://<device-ip>:8789`.
+
+
+  Playback and the Raspberry Pi 5:
+    - Files your device can play directly (Direct Play) cost almost no CPU. Common formats are MKV and MP4 with
+      H.264, HEVC, VP9 or AV1 video and AAC, AC3, DTS, FLAC or MP3 audio.
+    - If a device cannot play a file, Jellyfin converts it on the fly (transcoding). The Raspberry Pi 5 has no
+      hardware video encoder, so this runs on the CPU: fine for 1080p, too slow for 4K. Running coin nodes slow it down further.
+    - Image subtitles (PGS, DVD) often force transcoding. Text subtitles (SRT, ASS) do not.
+
+
+  Notes:
+    - Media folders are mounted read-only. Drives that are added in CoinNodeOS later appear automatically.
+    - Jellyfin has its own user accounts. Still, keep it inside your home network or use Tailscale; do not open its
+      port to the internet.
+    - Jellyfin is developed by the Jellyfin project (GPL-2.0). This package only installs the official linuxserver.io
+      image; DeepDance77 is not part of the Jellyfin project.
+developer: Jellyfin Project
+website: https://jellyfin.org
+repo: https://github.com/jellyfin/jellyfin
+support: https://github.com/DeepDance77/deepdance-solo-pools-store/issues
+submitter: DeepDance77
+submission: https://github.com/DeepDance77/deepdance-solo-pools-store
+dependencies: []
+port: 8789
+icon: https://raw.githubusercontent.com/DeepDance77/deepdance-solo-pools-store/main/ppc-solo-jellyfin/icon.svg?rev=1
+gallery: []
+path: ""
+defaultUsername: ""
+defaultPassword: ""
+releaseNotes: >-
+  First version in the DeepDance store: Jellyfin 12.4 (linuxserver.io image 12.4ubu2604-ls64).
+  Jellyfin release notes: https://github.com/jellyfin/jellyfin/releases

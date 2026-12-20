@@ -1,0 +1,54 @@
+manifestVersion: 1
+id: ppc-solo-emby
+category: media
+name: Emby
+version: "4.10.3.0"
+tagline: Personal media server for your movies, series and music
+description: >-
+  Emby Server organizes your movies, TV shows, music and photos with posters and details, and streams them to the
+  web browser, phones, tablets, smart TVs, game consoles and streaming boxes.
+
+
+  Getting started:
+    - Open Emby and create your admin account in the setup wizard.
+    - Add a library and pick a folder below `/drives`. There you find every drive you have mounted in CoinNodeOS
+      (Storage tab). Emby only reads these drives and never changes your files.
+    - Install the Emby app on your TV or phone and add the server by address: `http://<device-ip>:8790`.
+
+
+  Free and paid features:
+    - Free: libraries and metadata, user accounts, parental controls, streaming and software transcoding, playback in
+      the web browser, on Roku, Apple TV and LG/Samsung smart TVs.
+    - Emby Premiere (paid subscription from Emby LLC, not from this store): hardware transcoding, Live TV and DVR,
+      downloads and sync, intro skipping, backup plug-in. Some Emby apps (for example on iPhone, Windows or game consoles)
+      also need Premiere or a one-time unlock for full playback. The key is entered in Emby itself.
+    - Want everything free? Use the Jellyfin app from this store instead.
+
+
+  Playback and the Raspberry Pi 5:
+    - Files your device can play directly (Direct Play) cost almost no CPU.
+    - If a device cannot play a file, Emby converts it on the fly (transcoding). The Raspberry Pi 5 has no hardware video
+      encoder, so this runs on the CPU: fine for 1080p, too slow for 4K. Running coin nodes slow it down further.
+    - Image subtitles (PGS, DVD) often force transcoding. Text subtitles (SRT, ASS) do not.
+
+
+  Notes:
+    - Media folders are mounted read-only. Drives that are added in CoinNodeOS later appear automatically.
+    - Keep Emby inside your home network or use Tailscale; do not open its port to the internet.
+    - Emby is closed-source software of Emby LLC. This package only installs the linuxserver.io image of the official
+      Emby Server; DeepDance77 is not related to Emby LLC. Emby is a trademark of Emby LLC.
+developer: Emby LLC
+website: https://emby.media
+repo: ""
+support: https://github.com/DeepDance77/deepdance-solo-pools-store/issues
+submitter: DeepDance77
+submission: https://github.com/DeepDance77/deepdance-solo-pools-store
+dependencies: []
+port: 8790
+icon: https://raw.githubusercontent.com/DeepDance77/deepdance-solo-pools-store/main/ppc-solo-emby/icon.svg?rev=1
+gallery: []
+path: ""
+defaultUsername: ""
+defaultPassword: ""
+releaseNotes: >-
+  First version in the DeepDance store: Emby Server 4.10.3.0 (linuxserver.io image 4.10.3.0-ls313).
