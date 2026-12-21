@@ -27,17 +27,7 @@ Kostenlose Solo-Mining-Pool-Nodes für den Raspberry Pi 5. 0 % Gebühr, die komp
 |---|---|---|---|
 | ControlMyMiner | Control Bitaxe and NerdQAxe miners: pool library with one-click main/fallback pool, NerdQAxe dual pool, saved setups, remote overclocking with safety limits | 8786 | [control-my-miner](https://github.com/DeepDance77/control-my-miner) |
 
-### Media – StreamMyMedia
-
-Your own movies, series and music on every screen. Both apps read the drives you mount in CoinNodeOS (folder `/drives`, read-only).
-These packages only install the official software; Jellyfin and Emby are not made by DeepDance77.
-
-| App | What it does | Web UI | Software |
-|---|---|---|---|
-| Jellyfin | Free, open-source media server, every feature included | 8789 | [jellyfin.org](https://jellyfin.org) (GPL-2.0) |
-| Emby | Media server; some features and apps need a paid Emby Premiere key | 8790 | [emby.media](https://emby.media) (closed source, Emby LLC) |
-
-On the Raspberry Pi 5 both work best with Direct Play: the Pi 5 has no hardware video encoder, so transcoding runs on the CPU (fine for 1080p, not for 4K).
+Media apps (Jellyfin, Emby) are in the separate store [DeepDance Media](https://github.com/DeepDance77/deepdance-media-store).
 
 ## Install
 
