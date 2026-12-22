@@ -2,7 +2,7 @@ manifestVersion: 1
 id: ppc-solo-cheetahcoin
 category: altcoin
 name: Cheetahcoin Solo Pool
-version: "0.1.0"
+version: "0.1.1"
 tagline: Cheetahcoin (CHTA) full node with your own solo mining pool
 description: >-
   Cheetahcoin Solo Pool runs a Cheetahcoin full node (Cheetahcoin Core, a Bitcoin Core fork, MIT) and a Stratum V1 solo mining pool for SHA256d miners
