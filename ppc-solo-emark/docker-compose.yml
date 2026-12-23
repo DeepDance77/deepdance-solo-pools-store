@@ -22,7 +22,7 @@ services:
         chmod 700 /data/secrets
 
   node:
-    image: ghcr.io/deepdance77/emark-solo-pool-node:v0.1.0
+    image: ghcr.io/deepdance77/emark-solo-pool-node:v0.1.1
     user: "1000:1000"
     init: true
     restart: on-failure
@@ -41,7 +41,7 @@ services:
       - "4555:4555"   # nur P2P (Standard-P2P-Port von eMark, in keiner anderen App der Familie belegt); der RPC-Port 4444 wird nie veroeffentlicht
 
   web:
-    image: ghcr.io/deepdance77/emark-solo-pool:v0.1.0
+    image: ghcr.io/deepdance77/emark-solo-pool:v0.1.1
     user: "1000:1000"
     init: true
     restart: on-failure
